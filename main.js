@@ -1,7 +1,11 @@
 // Lancer ce fichier dans le terminal : node main.js
+<<<<<<< HEAD
 
-console.log("=== Garage du Rhône ===");
+console.log("=== Garage du de Lyon et du Rhône ===");
 
+=======
+console.log("=== Garage de Lyon ===");
+>>>>>>> feature/titre
 import { vehicules } from "./vehicules.js";
 
 //console.log(vehicules);
