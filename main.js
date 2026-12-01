@@ -21,7 +21,7 @@ console.log("1.4", vehicules[1].entretien?.garage ?? "Aucun entretien");
 console.log("1.5", vehicules[4].km ?? "Non concerné");
 console.log("1.5", vehicules[5].km ?? "Non concerné");
 
-// || agit sur les valeurs falsy donc tout cequi vaut zero ou est vide
+// || agit sur les valeurs falsy donc tout cequi vaut zero ou est vide etc
 /*console.log("1.5", vehicules[4].km || "Non concerné");
 console.log("1.5", vehicules[5].km || "Non concerné");*/
 
